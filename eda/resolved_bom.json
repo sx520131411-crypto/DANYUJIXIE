@@ -1,0 +1,342 @@
+{
+  "STM32G070": {
+    "key": "STM32G070",
+    "lcsc": "C529338",
+    "uuid": "d234cd89565548f4ab756c6f71c3389b",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "name": "STM32G070CBT6",
+    "mfrId": "",
+    "mfr": "",
+    "fpUuid": ""
+  },
+  "MAX31855": {
+    "key": "MAX31855",
+    "lcsc": "C52028",
+    "uuid": "8a64e9eb190c4f67b896a72df55fe502",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "name": "MAX31855KASA+T",
+    "mfrId": "",
+    "mfr": "",
+    "fpUuid": ""
+  },
+  "XL1509_5V": {
+    "key": "XL1509_5V",
+    "lcsc": "C2902368",
+    "uuid": "ec9481307c8f49fa8b44c9929bb1d132",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "name": "XL1509-5.0",
+    "mfrId": "",
+    "mfr": "",
+    "fpUuid": ""
+  },
+  "AMS1117_33": {
+    "key": "AMS1117_33",
+    "lcsc": "C6186",
+    "uuid": "9f9c6cb41c7449fd8acf96aceed2661a",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "name": "AMS1117-3.3_C6186",
+    "mfrId": "",
+    "mfr": "",
+    "fpUuid": ""
+  },
+  "SS34": {
+    "key": "SS34",
+    "lcsc": "C8678",
+    "uuid": "009407eaaa604eb9b6f73cc3868f316d",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "name": "SS34_C8678",
+    "mfrId": "",
+    "mfr": "",
+    "fpUuid": ""
+  },
+  "L_68UH": {
+    "key": "L_68UH",
+    "lcsc": "C9184",
+    "uuid": "d8b691ad36d344ccb16dcb5846cede23",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "name": "SM7850-680MT",
+    "mfrId": "",
+    "mfr": "",
+    "fpUuid": ""
+  },
+  "PPTC_24V": {
+    "key": "PPTC_24V",
+    "lcsc": "C12557",
+    "uuid": "3ad5835ea7ba45798552c3332cd588d9",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "name": "SMD1812P075TF/24_C12557",
+    "mfrId": "",
+    "mfr": "",
+    "fpUuid": ""
+  },
+  "C_220UF": {
+    "key": "C_220UF",
+    "lcsc": "C970697",
+    "uuid": "9a52af9d521f449fb00508acbf6cce37",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "name": "RVT1V221M0810 220UF 35V",
+    "mfrId": "",
+    "mfr": "",
+    "fpUuid": ""
+  },
+  "C_470UF": {
+    "key": "C_470UF",
+    "lcsc": "C2033",
+    "uuid": "9a76eea4e58440cc9036890086978194",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "name": "GR477M010F12RR0VL4FP0",
+    "mfrId": "",
+    "mfr": "",
+    "fpUuid": ""
+  },
+  "C_100NF": {
+    "key": "C_100NF",
+    "lcsc": "C14663",
+    "uuid": "96b39256cc3f4d80bd3b503deb4f3328",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "name": "CC0603KRX7R9BB104",
+    "mfrId": "",
+    "mfr": "",
+    "fpUuid": ""
+  },
+  "C_10NF": {
+    "key": "C_10NF",
+    "lcsc": "C57112",
+    "uuid": "ba0ef844dedf4abe96b23ed2bec15b20",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "name": "0603B103K500NT",
+    "mfrId": "",
+    "mfr": "",
+    "fpUuid": ""
+  },
+  "C_4U7": {
+    "key": "C_4U7",
+    "lcsc": "C19666",
+    "uuid": "9d6a8d9b94504b8e8615128aa8b87628",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "name": "CL10A475KO8NNNC",
+    "mfrId": "",
+    "mfr": "",
+    "fpUuid": ""
+  },
+  "C_10UF": {
+    "key": "C_10UF",
+    "lcsc": "C15850",
+    "uuid": "8c1f4a9e9d204b148b36ce719c891bd1",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "name": "CL21A106KAYNNNE_C15850",
+    "mfrId": "",
+    "mfr": "",
+    "fpUuid": ""
+  },
+  "C_10UF_50V": {
+    "key": "C_10UF_50V",
+    "lcsc": "C440198",
+    "uuid": "6e5726223dd84f70bc3b626fc7d1f72c",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "name": "GRM21BR61H106KE43L",
+    "mfrId": "",
+    "mfr": "",
+    "fpUuid": ""
+  },
+  "R_10K": {
+    "key": "R_10K",
+    "lcsc": "C25804",
+    "uuid": "b948db94476e4027ac8953235755ec96",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "name": "0603WAF1002T5E",
+    "mfrId": "",
+    "mfr": "",
+    "fpUuid": ""
+  },
+  "R_1K": {
+    "key": "R_1K",
+    "lcsc": "C21190",
+    "uuid": "18db11499a04403ba8c98e2f7a687fbc",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "name": "0603WAF1001T5E",
+    "mfrId": "",
+    "mfr": "",
+    "fpUuid": ""
+  },
+  "R_510R": {
+    "key": "R_510R",
+    "lcsc": "C23193",
+    "uuid": "33a3102241ba4ff69c357d325e1097f2",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "name": "0603WAF5100T5E",
+    "mfrId": "",
+    "mfr": "",
+    "fpUuid": ""
+  },
+  "S8050": {
+    "key": "S8050",
+    "lcsc": "C2146",
+    "uuid": "3c065a4fa3474f809e6f1da8871401be",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "name": "S8050 J3Y(RANGE:200-350)",
+    "mfrId": "",
+    "mfr": "",
+    "fpUuid": ""
+  },
+  "D_1N4148W": {
+    "key": "D_1N4148W",
+    "lcsc": "C81598",
+    "uuid": "76ae888fe00d40c59fce4253fc975718",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "name": "1N4148W_C81598",
+    "mfrId": "",
+    "mfr": "",
+    "fpUuid": ""
+  },
+  "RELAY_5V": {
+    "key": "RELAY_5V",
+    "lcsc": "C35449",
+    "uuid": "60c5333b7b694ffe99b994b52e81111a",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "name": "SRD-05VDC-SL-C",
+    "mfrId": "",
+    "mfr": "",
+    "fpUuid": ""
+  },
+  "BUZZER_5V": {
+    "key": "BUZZER_5V",
+    "lcsc": "C781860",
+    "uuid": "21989be0f242489086523a63d41e04d7",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "name": "TMB12A05",
+    "mfrId": "",
+    "mfr": "",
+    "fpUuid": ""
+  },
+  "LED_R": {
+    "key": "LED_R",
+    "lcsc": "C2286",
+    "uuid": "044668f4d8a64015bfbf32f95a0f5c4c",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "name": "KT-0603R",
+    "mfrId": "",
+    "mfr": "",
+    "fpUuid": ""
+  },
+  "LED_G": {
+    "key": "LED_G",
+    "lcsc": "C12624",
+    "uuid": "17e44128d9844dfbbaa973c52676ba94",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "name": "KT-0603G",
+    "mfrId": "",
+    "mfr": "",
+    "fpUuid": ""
+  },
+  "LED_Y": {
+    "key": "LED_Y",
+    "lcsc": "C2287",
+    "uuid": "4b4ca746c49046d2bac3797fec08faf2",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "name": "KT-0603Y",
+    "mfrId": "",
+    "mfr": "",
+    "fpUuid": ""
+  },
+  "EC11": {
+    "key": "EC11",
+    "lcsc": "C143790",
+    "uuid": "2ea04bd347f440e3abd356733c886e3d",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "name": "PEC11R-4215F-S0024",
+    "mfrId": "",
+    "mfr": "",
+    "fpUuid": ""
+  },
+  "SW_TACT": {
+    "key": "SW_TACT",
+    "lcsc": "C2885180",
+    "uuid": "c18fad70bdbe459ba661765fe729dd03",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "name": "TS-1187A-B-E-B",
+    "mfrId": "",
+    "mfr": "",
+    "fpUuid": ""
+  },
+  "HDR_14P": {
+    "key": "HDR_14P",
+    "lcsc": "C2905490",
+    "uuid": "401b1871287b4dbabedf87cdec61a3e5",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "name": "KH-2.54PH180-1X14P-L11.5",
+    "mfrId": "",
+    "mfr": "",
+    "fpUuid": ""
+  },
+  "HDR_4P": {
+    "key": "HDR_4P",
+    "lcsc": "C46635840",
+    "uuid": "b3eaf018df04449cab9d77f56e722dd1",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "name": "HX PM2.54-1x4P TP H8.5-YQ",
+    "mfrId": "",
+    "mfr": "",
+    "fpUuid": ""
+  },
+  "HDR_3P": {
+    "key": "HDR_3P",
+    "lcsc": "C54876732",
+    "uuid": "651efb090cac4c7282679bb05446902e",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "name": "PM2.54-1x3PWZ-H8.5",
+    "mfrId": "",
+    "mfr": "",
+    "fpUuid": ""
+  },
+  "HDR_2P": {
+    "key": "HDR_2P",
+    "lcsc": "C55218893",
+    "uuid": "1766ea8a13e04babbf8924745b92388b",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "name": "PM2.54-1x2PLT-H8.5-R",
+    "mfrId": "",
+    "mfr": "",
+    "fpUuid": ""
+  },
+  "TB_508_2P": {
+    "key": "TB_508_2P",
+    "lcsc": "C8465",
+    "uuid": "ed83dade445541fd9e7b4ebd59966e33",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "name": "WJ500V-5.08-2P",
+    "mfrId": "",
+    "mfr": "",
+    "fpUuid": ""
+  },
+  "TB_508_3P": {
+    "key": "TB_508_3P",
+    "lcsc": "C72334",
+    "uuid": "2f7bc2c4e6554a7a94f35dcc6981ce45",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "name": "WJ500V-5.08-03P-14-00A",
+    "mfrId": "",
+    "mfr": "",
+    "fpUuid": ""
+  },
+  "TB_508_4P": {
+    "key": "TB_508_4P",
+    "lcsc": "C42377749",
+    "uuid": "1c1d03eedb6c4f8690a3de90f184e2d3",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "name": "WJ500V-5.08-04P-14-00A",
+    "mfrId": "",
+    "mfr": "",
+    "fpUuid": ""
+  },
+  "MH_M3": {
+    "key": "MH_M3",
+    "lcsc": "C2993494",
+    "uuid": "d63b4b8326ae494f801b866f551199ec",
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "name": "M3",
+    "mfrId": "",
+    "mfr": "",
+    "fpUuid": ""
+  }
+}

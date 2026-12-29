@@ -1,0 +1,190 @@
+{
+  "STM32G070": {
+    "ok": false,
+    "err": "Request 8b07e459-b0ce-4931-947f-6259db48fb33 timed out after 15000ms"
+  },
+  "MAX31855": {
+    "ok": false,
+    "err": "Request 34979cad-b813-41e9-824b-cc0e6f14a5d0 timed out after 15000ms"
+  },
+  "XL1509_5V": {
+    "ok": false,
+    "err": "Request e7f99e69-1cde-4724-8623-4b1d8f532a0d timed out after 15000ms"
+  },
+  "AMS1117_33": {
+    "ok": false,
+    "err": "Request 7a25f54f-082f-4bee-9783-1fdf88a83cf5 timed out after 15000ms"
+  },
+  "SS34": {
+    "ok": false,
+    "err": "Request 9e252880-89eb-4d1e-a1db-36530a8137b6 timed out after 15000ms"
+  },
+  "L_68UH": {
+    "ok": false,
+    "err": "Request 9dc8ccb1-0bcd-4df3-834a-995c77af4f5c timed out after 15000ms"
+  },
+  "PPTC_24V": {
+    "ok": false,
+    "err": "Request bf1abb58-e2d9-4791-90a2-dd74357bf5a2 timed out after 15000ms"
+  },
+  "C_220UF": {
+    "ok": false,
+    "err": "Request bb7eaeab-530f-4f9d-b9c4-abf42e93c5b2 timed out after 15000ms"
+  },
+  "C_470UF": {
+    "ok": false,
+    "err": "Request 6cadbfd3-f05c-4b5e-845e-5127a6e805b0 timed out after 15000ms"
+  },
+  "C_100NF": {
+    "ok": false,
+    "err": "Request 92d84964-bfed-4aeb-a019-ad0e36160728 timed out after 15000ms"
+  },
+  "C_10NF": {
+    "ok": false,
+    "err": "Request 5eb5b256-0618-4211-883e-eb45a7c76ad7 timed out after 15000ms"
+  },
+  "C_4U7": {
+    "ok": false,
+    "err": "Request 893835fa-ea83-479b-b8e4-552d5727076e timed out after 15000ms"
+  },
+  "C_10UF": {
+    "ok": false,
+    "err": "Request 4a3f3831-476a-452e-8c87-cc6b906cdf0d timed out after 15000ms"
+  },
+  "C_10UF_50V": {
+    "ok": false,
+    "err": "Request 3ca02e39-fe17-40f1-8f46-b6ff96cafb74 timed out after 15000ms"
+  },
+  "R_10K": {
+    "ok": false,
+    "err": "Request 4dd79733-1285-4bfd-a9d6-28d30a222b86 timed out after 15000ms"
+  },
+  "R_1K": {
+    "ok": false,
+    "err": "Request eba0ee89-56d5-481c-b4cc-d5da81da898b timed out after 15000ms"
+  },
+  "R_510R": {
+    "ok": false,
+    "err": "Request 7804a323-e7e2-413b-a11c-01b3a832121b timed out after 15000ms"
+  },
+  "S8050": {
+    "ok": false,
+    "err": "Request 956f39d5-7bda-45ac-99b6-a48c7ede2960 timed out after 15000ms"
+  },
+  "D_1N4148W": {
+    "ok": false,
+    "err": "Request d9d65ea3-e78c-4989-94ca-f7bbea194c84 timed out after 15000ms"
+  },
+  "RELAY_5V": {
+    "ok": false,
+    "err": "Request af3d6b54-125c-4f72-8289-74ad1e30ba76 timed out after 15000ms"
+  },
+  "BUZZER_5V": {
+    "ok": false,
+    "err": "Request 499e96fa-e99e-461f-877f-3b44684de55d timed out after 15000ms"
+  },
+  "LED_R": {
+    "ok": false,
+    "err": "Request 53e04cce-209f-45c0-9528-95faec0330be timed out after 15000ms"
+  },
+  "LED_G": {
+    "ok": false,
+    "err": "Request 0cfee855-34b0-4af2-8887-15c65a2a58e4 timed out after 15000ms"
+  },
+  "LED_Y": {
+    "ok": false,
+    "err": "Request ff1a74a8-c1cb-4b80-a6de-baef0a687ad2 timed out after 15000ms"
+  },
+  "EC11": {
+    "ok": false,
+    "err": "Request 9566ba99-d324-429f-abdd-95b58deff256 timed out after 15000ms"
+  },
+  "SW_TACT": {
+    "ok": false,
+    "err": "Request bd9d3bde-51db-4ea2-a0d5-2537acd0251a timed out after 15000ms"
+  },
+  "HDR_14P": {
+    "ok": false,
+    "err": "Request d7e453ea-2e2a-4856-b8ab-1472e5d82d07 timed out after 15000ms"
+  },
+  "HDR_4P": {
+    "ok": false,
+    "err": "Request efc1de35-7aa6-4be4-a6b4-6302316e4e5d timed out after 15000ms"
+  },
+  "HDR_3P": {
+    "ok": false,
+    "err": "Request 4842627d-5395-49c2-b82d-9726812554cc timed out after 15000ms"
+  },
+  "HDR_2P": {
+    "ok": false,
+    "err": "Request a7f1afc2-e707-4ff0-8678-e7bde38d1691 timed out after 15000ms"
+  },
+  "TB_508_2P": {
+    "ok": false,
+    "err": "Request 64aeebce-bb60-4ab1-b540-a4e35403cbdc timed out after 15000ms"
+  },
+  "TB_508_3P": {
+    "ok": false,
+    "err": "Request 1c340b29-95c6-4a94-bd62-21bea7ef85ad timed out after 15000ms"
+  },
+  "TB_508_4P": {
+    "ok": true,
+    "pins": [
+      {
+        "num": "1",
+        "name": "1",
+        "dx": -20,
+        "dy": 15
+      },
+      {
+        "num": "2",
+        "name": "2",
+        "dx": -20,
+        "dy": 5
+      },
+      {
+        "num": "3",
+        "name": "3",
+        "dx": -20,
+        "dy": -5
+      },
+      {
+        "num": "4",
+        "name": "4",
+        "dx": -20,
+        "dy": -15
+      }
+    ]
+  },
+  "MH_M3": {
+    "ok": true,
+    "pins": [
+      {
+        "num": "2",
+        "name": "A",
+        "dx": 20,
+        "dy": 0
+      },
+      {
+        "num": "1",
+        "name": "K",
+        "dx": -20,
+        "dy": 0
+      }
+    ]
+  },
+  "_netPins": {
+    "nf": [
+      {
+        "dx": 0,
+        "dy": 0
+      }
+    ],
+    "np": [
+      {
+        "dx": 0,
+        "dy": 0
+      }
+    ]
+  }
+}
