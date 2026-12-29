@@ -1,0 +1,12 @@
+# Build outputs (regenerate locally; publish .hex/.bin via GitHub Releases)
+build/
+build_stm32/
+*.o
+*.elf
+*.map
+*.exe
+sim_nvm.bin
+
+# Python
+__pycache__/
+*.pyc

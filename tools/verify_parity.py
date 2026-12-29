@@ -11,7 +11,7 @@ import re
 import subprocess
 import sys
 
-DEFAULT_HTML_PATH = r"c:\Users\m1753\xwechat_files\wxid_v44ict73v4ju22_aad4\msg\file\2026-12\danyu_hmi_v8.html"
+DEFAULT_HTML_PATH = ""  # set DANYU_HMI_HTML or pass path as argv[2]
 
 
 def resolve_html_path():
